@@ -1,0 +1,43 @@
+{
+  "manifest_version": 3,
+  "name": "tvmon 티비몬, tvwiki 티비위키 등 불법 도박광고 제거기",
+  "version": "3.1.2",
+  "description": "불법 도박광고 제거기 티비몬 tvmon, 티비위키 tvwiki 등",
+  "permissions": ["storage", "declarativeNetRequest", "activeTab"],
+  "action": {
+    "default_title": "티비몬 등 도박광고 제거",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon 16.png",
+      "32": "icons/icon 32.png",
+      "48": "icons/icon 48.png",
+      "128": "icons/icon 128.png"
+    }
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js", "block-devtool.js"],
+      "run_at": "document_start"
+    }
+  ],
+  "host_permissions": ["https://123av.com/*", "https://tvmon1.com/*"],
+  "declarative_net_request": {
+    "rule_resources": [
+      {
+        "id": "rules",
+        "enabled": true,
+        "path": "rules.json"
+      }
+    ]
+  },
+  "icons": {
+    "16": "icons/icon 16.png",
+    "32": "icons/icon 32.png",
+    "48": "icons/icon 48.png",
+    "128": "icons/icon 128.png"
+  },
+  "background": {
+    "service_worker": "background.js"
+  }
+}

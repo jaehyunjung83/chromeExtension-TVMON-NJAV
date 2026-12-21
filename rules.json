@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "priority": 1,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "urlFilter": "||a.magsrv.com/ad-provider.js",
+      "initiatorDomains": ["123av.com", "tvmon1.com"],
+      "resourceTypes": ["script"]
+    }
+  },
+  {
+    "id": 2,
+    "priority": 1,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "urlFilter": "||cdn.jsdelivr.net/npm/disable-devtool",
+      "initiatorDomains": ["123av.com", "tvmon1.com", "tvwiki57.net"],
+      "resourceTypes": ["script"]
+    }
+  },
+  {
+    "id": 3,
+    "priority": 1,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "urlFilter": "||tvwiki57.net/devtool-gate.js",
+      "initiatorDomains": ["tvwiki57.net"],
+      "resourceTypes": ["script"]
+    }
+  }
+]
