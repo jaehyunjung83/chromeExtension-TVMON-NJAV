@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "tvmon 티비몬, tvwiki 티비위키 등 불법 도박광고 제거기",
-  "version": "3.1.2",
+  "version": "3.1.3",
   "description": "불법 도박광고 제거기 티비몬 tvmon, 티비위키 tvwiki 등",
   "permissions": ["storage", "declarativeNetRequest", "activeTab"],
   "action": {

@@ -75,6 +75,9 @@
           `njav/missav ai 광고 ${ele.length > 0 ? ele.length : "모두"} 제거`,
         );
       });
+
+      document.querySelector(".mn-related-container").remove();
+      showToast(`njav/missav ai mn 스크립트 하단 광고 제거`);
     }
     // njavtv 오른쪽 아래 고정 ai 광고
     if (document.querySelector("[class*=root]")) {
@@ -92,6 +95,10 @@
     if (document.querySelector(".banner_wrap2")) {
       document.querySelector(".banner_wrap2").remove();
       showToast("tvmon 도박 배너 제거");
+    }
+    if (document.querySelector(".tvp-ad")) {
+      document.querySelector(".tvp-ad").remove();
+      showToast("tvmon tvwiki 영상 시작 전 10초 도박 광고 제거");
     }
     // tvwiki main 도박 배너
     if (document.querySelector("#bannerList")) {
